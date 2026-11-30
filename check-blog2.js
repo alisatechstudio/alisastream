@@ -1,0 +1,23 @@
+const fs=require('fs');
+const s=fs.readFileSync('d:/WEBSITES/GitHub/Alisa Movies/blog/multi-language-subtitle-audio-guide.html','utf8');
+const start=s.indexOf('<div class="legal-content">');
+const faqIdx=s.indexOf('<!-- FAQ section -->');
+const bodyText=s.substring(start,faqIdx).replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
+const words=bodyText.split(' ').length;
+console.log('Body word count (excluding FAQ section):',words);
+const htmlFaqs=(s.match(/<h3 class="faq-q">/g)||[]).length;
+const jsonLdFaqs=(s.match(/"@type":\s*"Question"/g)||[]).length;
+console.log('HTML FAQ questions:',htmlFaqs);
+console.log('JSON-LD FAQ questions:',jsonLdFaqs);
+// check FAQ questions match
+const htmlQs=[...s.matchAll(/<h3 class="faq-q">(.+?)<\/h3>/g)].map(m=>m[1].trim());
+const jsonQs=[];
+const jsonPart=s.split('application/ld+json')[1];
+const jsonLd=json.parse;
+const parsed=JSON.parse(jsonPart.substring(jsonPart.indexOf('>")+1,jsonPart.indexOf('</script>')));
+const graph=parsed['@graph'];
+const faqPage=graph.find(n=>n['@type']==='FAQPage');
+const jsonQNames=faqPage.mainEntity.map(e=>e.name);
+console.log('HTML Qs:',JSON.stringify(htmlQs,null,2));
+console.log('JSON Qs:',JSON.stringify(jsonQNames,null,2));
+console.log('Match:',JSON.stringify(htmlQs)===JSON.stringify(jsonQNames));

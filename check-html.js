@@ -1,0 +1,14 @@
+const fs = require("fs");
+const content = fs.readFileSync("d:/WEBSITES/GitHub/Alisa Movies/blog/best-free-movie-streaming-sites-2026.html", "utf8");
+const bodyStart = content.indexOf("<div class=\"legal-content\">");
+const bodyEnd = content.indexOf("</article>");
+const body = content.substring(bodyStart, bodyEnd);
+const text = body.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
+const words = text.split(" ").length;
+console.log("Body word count:", words);
+console.log("H1 count:", (content.match(/<h1[\s>]/g) || []).length);
+console.log("H2 count:", (content.match(/<h2[\s>]/g) || []).length);
+console.log("FAQ items:", (content.match(/class="faq-item"/g) || []).length);
+console.log("faq-q count:", (content.match(/class="faq-q"/g) || []).length);
+console.log("faq-a count:", (content.match(/class="faq-a"/g) || []).length);
+console.log("blog-table rows:", (content.match(/<tr/g) || []).length);
