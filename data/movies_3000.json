@@ -1,5 +1,341 @@
 [
   {
+    "id": 1306322,
+    "tmdb_id": 1306322,
+    "title": "Spaceballs: The New One",
+    "name": "Spaceballs: The New One",
+    "release_date": "2027-04-22",
+    "vote_average": 7.5,
+    "vote_count": 100,
+    "popularity": 9.8865,
+    "media_type": "movie",
+    "poster_path": "https://image.tmdb.org/t/p/w500/hpL58seyWxFiqYEA3zAN7CBJ37q.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/iXNIjG6blR7YvJoJJAvbBrO4ZXh.jpg",
+    "overview": "Forty years after the events of the first Spaceballs, the galaxy is once again under threat. A threat so evil, so unstoppable, so completely lacking in any original ideas, that it has vowed to bring back the past... every last bit of it. With Lone Starr in hiding, Queen Vespa on the throne, and the Schwartz stretched thinner than a franchise releasing TV episodes theatrically, the only hope for the galaxy is Vespa's undisciplined son, Prince Starburst, and a mysterious Palace advisor named Destiny. Together, they must find Lone Starr, Yogurt, and any other iconic legacy characters fans are demanding before they discover the hard way that, while some threats you can fight, the reboot is not one of them.",
+    "genres": [
+      {
+        "id": 35,
+        "name": "Comedy"
+      },
+      {
+        "id": 878,
+        "name": "Science Fiction"
+      },
+      {
+        "id": 12,
+        "name": "Adventure"
+      }
+    ]
+  },
+  {
+    "id": 1625106,
+    "tmdb_id": 1625106,
+    "title": "Permafrost",
+    "name": "Permafrost",
+    "release_date": "2026-12-10",
+    "vote_average": 5,
+    "vote_count": 1,
+    "popularity": 1.59,
+    "media_type": "movie",
+    "poster_path": "https://image.tmdb.org/t/p/w500/fxlJ2rbqyYSDv2dPcMq6pwutwX3.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+    "overview": "Follows Marcus Tell and Ann Wilding, the Swedish police's most unlikely duo, forced to unite when their seemingly vastly different investigations lead to the same dramatic conclusion: an attack during Stockholm's Nobel Week.",
+    "genres": [
+      {
+        "id": 28,
+        "name": "Action"
+      },
+      {
+        "id": 35,
+        "name": "Comedy"
+      },
+      {
+        "id": 18,
+        "name": "Drama"
+      }
+    ]
+  },
+  {
+    "id": 1866031,
+    "tmdb_id": 1866031,
+    "title": "Sing: Holiday Dance-Off",
+    "name": "Sing: Holiday Dance-Off",
+    "release_date": "2026-12-09",
+    "vote_average": 4,
+    "vote_count": 2,
+    "popularity": 4.5882,
+    "media_type": "movie",
+    "poster_path": "https://image.tmdb.org/t/p/w500/brXnS6gHNbSG5ajHwZc2taFLhh1.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/5tjugOHNlHX3JHew207GG044nsJ.jpg",
+    "overview": "Teenage Buster Moon directs a spectacular high school holiday concert, then works tirelessly to take the girl of his dreams and the star of his show to an exclusive dance-off. But an evening he imagined as a perfect first date turns into a painful public humiliation.",
+    "genres": [
+      {
+        "id": 16,
+        "name": "Animation"
+      },
+      {
+        "id": 35,
+        "name": "Comedy"
+      },
+      {
+        "id": 10751,
+        "name": "Family"
+      },
+      {
+        "id": 10402,
+        "name": "Music"
+      },
+      {
+        "id": 10749,
+        "name": "Romance"
+      }
+    ]
+  },
+  {
+    "id": 1389765,
+    "tmdb_id": 1389765,
+    "title": "Batman: Knightfall Part 2: Knightquest",
+    "name": "Batman: Knightfall Part 2: Knightquest",
+    "release_date": "2026-12-14",
+    "vote_average": 7.5,
+    "vote_count": 100,
+    "popularity": 7.0432,
+    "media_type": "movie",
+    "poster_path": "https://image.tmdb.org/t/p/w500/9jGwTCEYaOg3xxnKFaL5ukVexLp.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/2Jcw1LQCReeSLB1TRodHqs2a0Cv.jpg",
+    "overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
+    "genres": [
+      {
+        "id": 16,
+        "name": "Animation"
+      },
+      {
+        "id": 28,
+        "name": "Action"
+      },
+      {
+        "id": 12,
+        "name": "Adventure"
+      }
+    ]
+  },
+  {
+    "id": 1458319,
+    "tmdb_id": 1458319,
+    "title": "How to Train Your Dragon 2",
+    "name": "How to Train Your Dragon 2",
+    "release_date": "2027-06-09",
+    "vote_average": 7.5,
+    "vote_count": 100,
+    "popularity": 3.6716,
+    "media_type": "movie",
+    "poster_path": "https://image.tmdb.org/t/p/w500/cCWu39xB8P5SFRCaCxgkzmxy9jE.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/jsmtdtkb9i2dMOKKofzy6SuK56Z.jpg",
+    "overview": "Two years after Hiccup, Toothless, Astrid, and their friends united Vikings and dragons, harmony reigns on the island of Berk. Chief Stoick the Vast is now beginning to prepare Hiccup to lead, even if Hiccup himself isn’t quite sure about that plan. He would much rather be traveling the wider world with Toothless, helping to resolve human-dragon conflicts beyond Berk, and that goal will lead him to a life-changing discovery. However, a new threat is brewing. A vengeful warlord, who harbors a simmering rage toward Hiccup’s family, is building an army powerful enough to destroy the peace that Hiccup and his friends fought to create. Now, all of Berk must bring together everything they know about dragons and justice to protect the people, and dragons, they most love.",
+    "genres": [
+      {
+        "id": 28,
+        "name": "Action"
+      },
+      {
+        "id": 12,
+        "name": "Adventure"
+      },
+      {
+        "id": 10751,
+        "name": "Family"
+      },
+      {
+        "id": 14,
+        "name": "Fantasy"
+      }
+    ]
+  },
+  {
+    "id": 1733518,
+    "tmdb_id": 1733518,
+    "title": "Bouma",
+    "name": "Bouma",
+    "release_date": "2026-11-12",
+    "vote_average": 5.3,
+    "vote_count": 3,
+    "popularity": 4.0183,
+    "media_type": "movie",
+    "poster_path": "https://image.tmdb.org/t/p/w500/l526Yk6NJeEhxSx9dmRMPOwt3tT.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/4tD7acmUkvWklzOYEHjyYJ6VWMl.jpg",
+    "overview": "A struggling singer returns to an isolated, secret-shrouded estate tied to her own forgotten past. Simultaneously, a police investigation into a series of missing women intersects with the estate, blurring past memories and active crime.",
+    "genres": [
+      {
+        "id": 9648,
+        "name": "Mystery"
+      },
+      {
+        "id": 53,
+        "name": "Thriller"
+      }
+    ]
+  },
+  {
+    "id": 1564831,
+    "tmdb_id": 1564831,
+    "title": "Tombé du ciel",
+    "name": "Tombé du ciel",
+    "release_date": "2026-08-12",
+    "vote_average": 6.3,
+    "vote_count": 37,
+    "popularity": 2.3378,
+    "media_type": "movie",
+    "poster_path": "https://image.tmdb.org/t/p/w500/bLBhICyMLetKIzLg6rKHiUp9kaL.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/41i8pni06WdVZrnTeSRBixpNSfS.jpg",
+    "overview": "Watch Tombé du ciel in HD quality with multi-server streaming options on Alisa Movies.",
+    "genres": [
+      {
+        "id": 35,
+        "name": "Comedy"
+      },
+      {
+        "id": 10751,
+        "name": "Family"
+      }
+    ]
+  },
+  {
+    "id": 270596,
+    "tmdb_id": 270596,
+    "title": "The Murder of JonBenét Ramsey",
+    "name": "The Murder of JonBenét Ramsey",
+    "release_date": "2026-12-10",
+    "vote_average": 10,
+    "vote_count": 1,
+    "popularity": 9.6862,
+    "media_type": "tv",
+    "poster_path": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
+    "overview": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy.",
+    "genres": [
+      {
+        "id": 18,
+        "name": "Drama"
+      },
+      {
+        "id": 80,
+        "name": "Crime"
+      }
+    ]
+  },
+  {
+    "id": 331480,
+    "tmdb_id": 331480,
+    "title": "Who the Hell Is Hamish?",
+    "name": "Who the Hell Is Hamish?",
+    "release_date": "2026-12-10",
+    "vote_average": 7.5,
+    "vote_count": 100,
+    "popularity": 2.4713,
+    "media_type": "tv",
+    "poster_path": "https://image.tmdb.org/t/p/w500/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/evOAQl8k7JbbyBo26odTf5eBJgE.jpg",
+    "overview": "Inspired by an industrious fraudster, and the group of victims who eventually decided they had had enough of him, the charming and cultured Hamish sets his sights on Bec, a recently divorced single mother with three sons and access to a significant family trust. When Bec notices gaps in his story and some odd behaviour, what starts as private unease widens into something far larger: a pattern of deception spanning continents and suspected of leaving more than $70 million in its wake.",
+    "genres": [
+      {
+        "id": 18,
+        "name": "Drama"
+      },
+      {
+        "id": 80,
+        "name": "Crime"
+      }
+    ]
+  },
+  {
+    "id": 319022,
+    "tmdb_id": 319022,
+    "title": "Hate Me Love Me",
+    "name": "Hate Me Love Me",
+    "release_date": "2026-12-10",
+    "vote_average": 7.5,
+    "vote_count": 100,
+    "popularity": 2.4205,
+    "media_type": "tv",
+    "poster_path": "https://image.tmdb.org/t/p/w500/6iRlztvFNl5l4ZIgemICTqBzLuA.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/bfgW3lVbJ9tbCVLtOXvJDJE45OX.jpg",
+    "overview": "Driven by revenge, an engineer finds himself caught in the twisted affection of a powerful man whose love is as dangerous as his hatred.",
+    "genres": [
+      {
+        "id": 18,
+        "name": "Drama"
+      }
+    ]
+  },
+  {
+    "id": 283141,
+    "tmdb_id": 283141,
+    "title": "Lil Kev",
+    "name": "Lil Kev",
+    "release_date": "2025-03-06",
+    "vote_average": 6.9,
+    "vote_count": 8,
+    "popularity": 6.1972,
+    "media_type": "tv",
+    "poster_path": "https://image.tmdb.org/t/p/w500/rnWr6Xr72Lsqf2JH52BdticR3Dc.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/fMCewQBoRlPQOZcSmGJOf3cWDMO.jpg",
+    "overview": "Set in 1993 North Philadelphia, follow 12-year-old Kevin Hart, whose wild imagination and unshakable optimism constantly collide with his neighborhood's harsh realities. At the same time, his no-nonsense mother Nancy juggles night shifts as an E.R. nurse while waging a one-woman war to keep Kev on track – no easy feat with his mischievous older brother Robert blazing all the wrong trails, his trainwreck father Henry's outrageous attempts to win Nancy back, and his ex-con uncle Richard Jr.'s questionable life advice.",
+    "genres": [
+      {
+        "id": 16,
+        "name": "Animation"
+      },
+      {
+        "id": 35,
+        "name": "Comedy"
+      }
+    ]
+  },
+  {
+    "id": 290388,
+    "tmdb_id": 290388,
+    "title": "YOLANTHE",
+    "name": "YOLANTHE",
+    "release_date": "2025-06-18",
+    "vote_average": 6,
+    "vote_count": 1,
+    "popularity": 1.9651,
+    "media_type": "tv",
+    "poster_path": "https://image.tmdb.org/t/p/w500/yI2Z70b4vHfQWUFUY3rdZcTxqes.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/oIcCYbSJKv8wUjT5uxj79jsR5ru.jpg",
+    "overview": "This reality series follows Yolanthe Cabau in her glamorous new life in Los Angeles as she faces unexpected challenges and ghosts from her past.",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "Reality"
+      }
+    ]
+  },
+  {
+    "id": 256726,
+    "tmdb_id": 256726,
+    "title": "Tantara",
+    "name": "Tantara",
+    "release_date": "2026-12-11",
+    "vote_average": 10,
+    "vote_count": 1,
+    "popularity": 9.0515,
+    "media_type": "tv",
+    "poster_path": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/ijYxv1GpYVpZpENQPgxacc2PpCC.jpg",
+    "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
+    "genres": [
+      {
+        "id": 18,
+        "name": "Drama"
+      },
+      {
+        "id": 10768,
+        "name": "War & Politics"
+      }
+    ]
+  },
+  {
     "id": 1401586,
     "tmdb_id": 1401586,
     "title": "Sonic the Hedgehog 4",
@@ -7,7 +343,7 @@
     "release_date": "2027-03-11",
     "vote_average": 7.5,
     "vote_count": 100,
-    "popularity": 23.785,
+    "popularity": 49.4338,
     "media_type": "movie",
     "poster_path": "https://image.tmdb.org/t/p/w500/fszzCq8FHAw0Z5aTu9EuRtcpDuP.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/eGPxyJycPcdKsDO5xNGHaPLQPa1.jpg",
@@ -39,7 +375,7 @@
     "release_date": "2027-01-15",
     "vote_average": 7.5,
     "vote_count": 100,
-    "popularity": 3.6086,
+    "popularity": 6.5309,
     "media_type": "movie",
     "poster_path": "https://image.tmdb.org/t/p/w500/l9bdGXAu3DYvGoFPV7jcgyu5Z78.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/waxNRahsgtEgwHlyEKlMlQgNUaU.jpg",
@@ -151,7 +487,7 @@
     "release_date": "2024-05-09",
     "vote_average": 8.3,
     "vote_count": 693,
-    "popularity": 20.7567,
+    "popularity": 53.5616,
     "media_type": "tv",
     "poster_path": "https://image.tmdb.org/t/p/w500/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
@@ -169,9 +505,9 @@
     "title": "Grifters",
     "name": "Grifters",
     "release_date": "2026-12-09",
-    "vote_average": 7.5,
+    "vote_average": 2,
     "vote_count": 100,
-    "popularity": 2.9478,
+    "popularity": 22.5924,
     "media_type": "tv",
     "poster_path": "https://image.tmdb.org/t/p/w500/qNFhh1JqBAtJti0w2ztLEvZKvKT.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
@@ -199,7 +535,7 @@
     "release_date": "2026-12-09",
     "vote_average": 7,
     "vote_count": 3,
-    "popularity": 5.3597,
+    "popularity": 19.7252,
     "media_type": "tv",
     "poster_path": "https://image.tmdb.org/t/p/w500/w7ESXIZRr53e09X9uJ6QugUk6it.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/mNff4Cv49lmJRBqZNAOpWbPUjCw.jpg",
@@ -217,9 +553,9 @@
     "title": "The Riot",
     "name": "The Riot",
     "release_date": "2026-12-09",
-    "vote_average": 7.5,
+    "vote_average": 6.3,
     "vote_count": 100,
-    "popularity": 2.2501,
+    "popularity": 20.2779,
     "media_type": "tv",
     "poster_path": "https://image.tmdb.org/t/p/w500/iVDjQgaZIvwUAHcUUoEvn5OUloU.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg",
@@ -407,7 +743,7 @@
     "release_date": "2027-03-25",
     "vote_average": 7.5,
     "vote_count": 100,
-    "popularity": 25.4091,
+    "popularity": 34.454,
     "media_type": "movie",
     "poster_path": "https://image.tmdb.org/t/p/w500/gEGDDG6QMDFZ1sV32CGxvzaVPnv.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/sUUqhpEzNw0JgupawhxWeV0Iwx0.jpg",
@@ -463,7 +799,7 @@
     "release_date": "2021-08-31",
     "vote_average": 8.4,
     "vote_count": 2365,
-    "popularity": 129.7681,
+    "popularity": 132.0627,
     "media_type": "tv",
     "poster_path": "https://image.tmdb.org/t/p/w500/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
@@ -515,7 +851,7 @@
     "release_date": "2025-02-28",
     "vote_average": 6,
     "vote_count": 14,
-    "popularity": 9.6173,
+    "popularity": 10.3333,
     "media_type": "tv",
     "poster_path": "https://image.tmdb.org/t/p/w500/bBkIv2ldC7f3ZVKNUENOGs06pt5.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/p7hlNqTj9clI0F9qzqnEFsvaSL.jpg",
@@ -587,7 +923,7 @@
     "release_date": "2006-12-05",
     "vote_average": 7.1,
     "vote_count": 5898,
-    "popularity": 35.4586,
+    "popularity": 38.0873,
     "media_type": "movie",
     "poster_path": "https://image.tmdb.org/t/p/w500/h1ITOpvJN3Tw4Sy60w2QTfYMvdd.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
@@ -837,7 +1173,7 @@
     "title": "Diary of a Wimpy Kid Christmas: The Getaway",
     "name": "Diary of a Wimpy Kid Christmas: The Getaway",
     "release_date": "2026-12-04",
-    "vote_average": 6.7,
+    "vote_average": 6.6,
     "vote_count": 5,
     "popularity": 27.2134,
     "media_type": "movie",
@@ -1409,7 +1745,7 @@
     "title": "In the Two Family",
     "name": "In the Two Family",
     "release_date": "2026-12-03",
-    "vote_average": 7.8,
+    "vote_average": 7.9,
     "vote_count": 2,
     "popularity": 470.9302,
     "media_type": "movie",
@@ -2159,7 +2495,7 @@
     "release_date": "2024-08-13",
     "vote_average": 7.2,
     "vote_count": 243,
-    "popularity": 87.1409,
+    "popularity": 91.3313,
     "media_type": "tv",
     "poster_path": "https://image.tmdb.org/t/p/w500/lUGG3lxIF3f2N796t4aHmxDhLK5.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/yj8g84iczcJVg3zCxVGpfdEMMxg.jpg",
@@ -2215,7 +2551,7 @@
     "release_date": "2026-12-02",
     "vote_average": 7.2,
     "vote_count": 100,
-    "popularity": 25.5056,
+    "popularity": 25.9995,
     "media_type": "movie",
     "poster_path": "https://image.tmdb.org/t/p/w500/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
@@ -2921,9 +3257,9 @@
     "title": "Big Girls Don't Cry",
     "name": "Big Girls Don't Cry",
     "release_date": "2026-10-08",
-    "vote_average": 7.5,
+    "vote_average": 5,
     "vote_count": 100,
-    "popularity": 3.167,
+    "popularity": 5.1922,
     "media_type": "movie",
     "poster_path": "https://image.tmdb.org/t/p/w500/u7AAna0FE3d0yIzlLeBbxIcvtp0.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/5SXqcE79Jn210KsFgIyIy7t1Kdo.jpg",
@@ -3233,7 +3569,7 @@
     "title": "Nine to Six",
     "name": "Nine to Six",
     "release_date": "2026-11-25",
-    "vote_average": 4.5,
+    "vote_average": 4.9,
     "vote_count": 100,
     "popularity": 26.7955,
     "media_type": "tv",
@@ -3657,7 +3993,7 @@
     "title": "Hansel & Gretel's Halloween",
     "name": "Hansel & Gretel's Halloween",
     "release_date": "2026-08-01",
-    "vote_average": 6.7,
+    "vote_average": 6.5,
     "vote_count": 6,
     "popularity": 170.2579,
     "media_type": "movie",
@@ -3711,7 +4047,7 @@
     "release_date": "2010-07-15",
     "vote_average": 8.4,
     "vote_count": 40799,
-    "popularity": 57.9369,
+    "popularity": 58.7796,
     "media_type": "movie",
     "poster_path": "https://image.tmdb.org/t/p/w500/xlaY2zyzMfkhk0HSC5VUwzoZPU1.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
@@ -3965,7 +4301,7 @@
     "title": "Violent Night 2",
     "name": "Violent Night 2",
     "release_date": "2026-12-02",
-    "vote_average": 6.8,
+    "vote_average": 6.6,
     "vote_count": 100,
     "popularity": 57.564,
     "media_type": "movie",
@@ -4249,7 +4585,7 @@
     "title": "Steps",
     "name": "Steps",
     "release_date": "2026-11-20",
-    "vote_average": 7.3,
+    "vote_average": 7.4,
     "vote_count": 1,
     "popularity": 129.2548,
     "media_type": "movie",
@@ -5867,7 +6203,7 @@
     "release_date": "2026-12-25",
     "vote_average": 7.5,
     "vote_count": 100,
-    "popularity": 27.4918,
+    "popularity": 33.7167,
     "media_type": "tv",
     "poster_path": "https://image.tmdb.org/t/p/w500/6spxkjxCcog8HR3cLsDVROsjz3h.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/4737GKC5SaD0L7hbjxBG1DF7c4R.jpg",
@@ -6481,7 +6817,7 @@
     "title": "The Gentleman Thief",
     "name": "The Gentleman Thief",
     "release_date": "2026-07-31",
-    "vote_average": 5.5,
+    "vote_average": 5.7,
     "vote_count": 34,
     "popularity": 6.6932,
     "media_type": "movie",
@@ -7401,7 +7737,7 @@
     "title": "Scene",
     "name": "Scene",
     "release_date": "2026-11-05",
-    "vote_average": 7.8,
+    "vote_average": 7.7,
     "vote_count": 10,
     "popularity": 189.9074,
     "media_type": "movie",
@@ -8361,7 +8697,7 @@
     "title": "Ghost Soldier",
     "name": "Ghost Soldier",
     "release_date": "2026-11-04",
-    "vote_average": 8.6,
+    "vote_average": 8.5,
     "vote_count": 3,
     "popularity": 136.7263,
     "media_type": "movie",
@@ -8697,7 +9033,7 @@
     "title": "Club Kid",
     "name": "Club Kid",
     "release_date": "2026-11-04",
-    "vote_average": 8,
+    "vote_average": 7.9,
     "vote_count": 2,
     "popularity": 21.8718,
     "media_type": "movie",
@@ -8885,7 +9221,7 @@
     "title": "The Rules",
     "name": "The Rules",
     "release_date": "2026-10-28",
-    "vote_average": 9.5,
+    "vote_average": 9,
     "vote_count": 1,
     "popularity": 229.8829,
     "media_type": "tv",
@@ -9127,7 +9463,7 @@
     "release_date": "2025-06-03",
     "vote_average": 7.3,
     "vote_count": 140,
-    "popularity": 47.1998,
+    "popularity": 49.9552,
     "media_type": "tv",
     "poster_path": "https://image.tmdb.org/t/p/w500/y8EWrf5Ry1WmYksWT7MOPWexvr5.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/hTYYtZQVNDHu7rqgRjhHjVBWawd.jpg",
@@ -9333,9 +9669,9 @@
     "title": "How to Rob a Bank",
     "name": "How to Rob a Bank",
     "release_date": "2026-11-11",
-    "vote_average": 6.3,
+    "vote_average": 6.4,
     "vote_count": 100,
-    "popularity": 85.5723,
+    "popularity": 122.9274,
     "media_type": "movie",
     "poster_path": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/xghtLO90cQPybH85aw1C3bZ2P3.jpg",
@@ -10975,7 +11311,7 @@
     "release_date": "2014-01-08",
     "vote_average": 8.4,
     "vote_count": 2649,
-    "popularity": 164.9721,
+    "popularity": 169.701,
     "media_type": "tv",
     "poster_path": "https://image.tmdb.org/t/p/w500/w7R4ooo2IbOfBKOoMDwaiMGsNQf.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/18KSsDgcGQds7yOMC6MVRTbVJwt.jpg",
@@ -13737,7 +14073,7 @@
     "title": "Klara and the Sun",
     "name": "Klara and the Sun",
     "release_date": "2026-10-21",
-    "vote_average": 6.1,
+    "vote_average": 6,
     "vote_count": 100,
     "popularity": 106.9356,
     "media_type": "movie",
@@ -15629,7 +15965,7 @@
     "title": "Wicker",
     "name": "Wicker",
     "release_date": "2026-10-21",
-    "vote_average": 7.7,
+    "vote_average": 7.6,
     "vote_count": 100,
     "popularity": 85.2088,
     "media_type": "movie",
@@ -17113,9 +17449,9 @@
     "title": "Fool in Love",
     "name": "Fool in Love",
     "release_date": "2026-10-08",
-    "vote_average": 7.5,
+    "vote_average": 9.7,
     "vote_count": 100,
-    "popularity": 17.958,
+    "popularity": 36.8956,
     "media_type": "tv",
     "poster_path": "https://image.tmdb.org/t/p/w500/tE5gpl1mUEnyyGS0KpaOqs042Z9.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/hlspaGaavZx1iIwhWbrKU8gH2XU.jpg",
@@ -17465,7 +17801,7 @@
     "title": "Merry Berry Love",
     "name": "Merry Berry Love",
     "release_date": "2026-10-07",
-    "vote_average": 8.3,
+    "vote_average": 7,
     "vote_count": 2,
     "popularity": 57.4537,
     "media_type": "tv",
@@ -20477,7 +20813,7 @@
     "title": "The Man with the Bag",
     "name": "The Man with the Bag",
     "release_date": "2026-12-02",
-    "vote_average": 6.4,
+    "vote_average": 6.5,
     "vote_count": 100,
     "popularity": 212.1767,
     "media_type": "movie",
@@ -21465,7 +21801,7 @@
     "title": "Dune: Part Three",
     "name": "Dune: Part Three",
     "release_date": "2026-12-15",
-    "vote_average": 7.5,
+    "vote_average": 4.7,
     "vote_count": 100,
     "popularity": 177.8139,
     "media_type": "movie",
@@ -22105,9 +22441,9 @@
     "title": "Goede Tijden, Slechte Tijden",
     "name": "Goede Tijden, Slechte Tijden",
     "release_date": "1990-10-01",
-    "vote_average": 5,
+    "vote_average": 4.9,
     "vote_count": 21,
-    "popularity": 392.1498,
+    "popularity": 462.5905,
     "media_type": "tv",
     "poster_path": "https://image.tmdb.org/t/p/w500/p1oXgtJ0q0wAcEp3tHA5DpiynxL.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/ksNrsIkIwFKpetIyiUA7kBSBKvC.jpg",
@@ -23105,7 +23441,7 @@
     "title": "Ray Gunn",
     "name": "Ray Gunn",
     "release_date": "2026-12-03",
-    "vote_average": 8.7,
+    "vote_average": 8.8,
     "vote_count": 100,
     "popularity": 49.9612,
     "media_type": "movie",
@@ -23585,7 +23921,7 @@
     "title": "Legend of the White Dragon",
     "name": "Legend of the White Dragon",
     "release_date": "2026-08-28",
-    "vote_average": 6.5,
+    "vote_average": 6.7,
     "vote_count": 4,
     "popularity": 85.7,
     "media_type": "movie",
@@ -23819,7 +24155,7 @@
     "release_date": "2010-07-11",
     "vote_average": 8.1,
     "vote_count": 219,
-    "popularity": 668.6046,
+    "popularity": 752.4467,
     "media_type": "tv",
     "poster_path": "https://image.tmdb.org/t/p/w500/2Wmmu1MkqxJ48J7aySET9EKEjXz.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/wsHj4oHQJoe7DMYaqNFwVoyLiAh.jpg",
@@ -24241,7 +24577,7 @@
     "title": "Wildwood",
     "name": "Wildwood",
     "release_date": "2026-10-21",
-    "vote_average": 8.4,
+    "vote_average": 8.3,
     "vote_count": 100,
     "popularity": 2183.8371,
     "media_type": "movie",
@@ -24837,7 +25173,7 @@
     "title": "The Dark Knight",
     "name": "The Dark Knight",
     "release_date": "2008-07-16",
-    "vote_average": 7.5,
+    "vote_average": 8.5,
     "vote_count": 36767,
     "popularity": 4135.6789,
     "media_type": "movie",
@@ -26679,7 +27015,7 @@
     "release_date": "1971-04-03",
     "vote_average": 6.5,
     "vote_count": 109,
-    "popularity": 315.2572,
+    "popularity": 377.3629,
     "media_type": "tv",
     "poster_path": "https://image.tmdb.org/t/p/w500/2DIBDFHiKQawz4WPsYekl9DHwyA.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/usLRh1bcbL0Q9X8zf6rL4OV1qrA.jpg",
@@ -26959,7 +27295,7 @@
     "release_date": "2005-10-13",
     "vote_average": 5.4,
     "vote_count": 112,
-    "popularity": 476.574,
+    "popularity": 492.7574,
     "media_type": "tv",
     "poster_path": "https://image.tmdb.org/t/p/w500/3bzECfllho8PphdYujLUIuhncJD.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/s1dTt4M31q2HwD5Fkl1tf5tQzJg.jpg",
@@ -28884,7 +29220,7 @@
         "name": "Adventure"
       }
     ],
-    "popularity": 81.3588,
+    "popularity": 82.2914,
     "vote_count": 8561
   },
   {
@@ -29708,7 +30044,7 @@
         "name": "Adventure"
       }
     ],
-    "popularity": 69.1399,
+    "popularity": 69.6575,
     "vote_count": 15537
   },
   {
@@ -41443,7 +41779,7 @@
     "tmdb_id": 1232449,
     "title": "Young Hearts",
     "release_date": "2024-10-26",
-    "vote_average": 8.6,
+    "vote_average": 6.3,
     "media_type": "movie",
     "poster_path": "https://image.tmdb.org/t/p/w500/iGCtYxfuvXfy0BD5m6p7vKuPOxS.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/3HaqAPZ0C8n6Hd5T86U53yJlBAN.jpg",
@@ -41458,7 +41794,7 @@
         "name": "Romance"
       }
     ],
-    "popularity": 296.5008,
+    "popularity": 463.1174,
     "vote_count": 315
   },
   {
@@ -89600,7 +89936,7 @@
         "name": "Drama"
       }
     ],
-    "popularity": 12.3685,
+    "popularity": 12.9319,
     "vote_count": 50
   },
   {
