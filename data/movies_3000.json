@@ -1,5 +1,225 @@
 [
   {
+    "id": 1620662,
+    "tmdb_id": 1620662,
+    "title": "The Champs",
+    "name": "The Champs",
+    "release_date": "2026-12-15",
+    "vote_average": 5.5,
+    "vote_count": 2,
+    "popularity": 1.6619,
+    "media_type": "movie",
+    "poster_path": "https://image.tmdb.org/t/p/w500/zLttIeKvJdJyacMRMUNknlL3QHW.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/7wxoJmFd8NCkE3cgpuXpO9XQtT0.jpg",
+    "overview": "A stubborn and hotheaded minor league basketball coach is forced to train a Special Olympics team when he is sentenced to community service.",
+    "genres": [
+      {
+        "id": 35,
+        "name": "Comedy"
+      },
+      {
+        "id": 18,
+        "name": "Drama"
+      }
+    ]
+  },
+  {
+    "id": 1461490,
+    "tmdb_id": 1461490,
+    "title": "Hershey",
+    "name": "Hershey",
+    "release_date": "2026-11-25",
+    "vote_average": 8.8,
+    "vote_count": 10,
+    "popularity": 3.9784,
+    "media_type": "movie",
+    "poster_path": "https://image.tmdb.org/t/p/w500/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/mFAalGTR6PBJPPNbjVklMJ6OhSB.jpg",
+    "overview": "Based on the life of Milton Hershey, founder of the iconic Hershey chocolate company. Milton's grit and determination to conquer the world of candy-making propel him from bankruptcy to monumental success, and the love of his life, Kitty, helps him build a legacy sweeter than any candy bar. But when Kitty falls ill, Milton’s wild optimism teeters on the edge of destruction, and she sparks an even bolder dream: to leave their fortune in the hands of America’s children in need.",
+    "genres": [
+      {
+        "id": 18,
+        "name": "Drama"
+      },
+      {
+        "id": 36,
+        "name": "History"
+      },
+      {
+        "id": 10749,
+        "name": "Romance"
+      }
+    ]
+  },
+  {
+    "id": 1760638,
+    "tmdb_id": 1760638,
+    "title": "You Can't Leave",
+    "name": "You Can't Leave",
+    "release_date": "2026-10-16",
+    "vote_average": 9.3,
+    "vote_count": 3,
+    "popularity": 2.7632,
+    "media_type": "movie",
+    "poster_path": "https://image.tmdb.org/t/p/w500/n8X4geolvhtAdcQ4mg8LnLv7gAE.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/funjffI3I0TcGLfekaqkYg8ZlMc.jpg",
+    "overview": "Searching for a missing friend, a group enters a dark forest and discovers an abandoned cabin concealing an ancient evil. As night falls, they must survive the shadows and uncover the truth before it is too late.",
+    "genres": [
+      {
+        "id": 27,
+        "name": "Horror"
+      },
+      {
+        "id": 9648,
+        "name": "Mystery"
+      },
+      {
+        "id": 53,
+        "name": "Thriller"
+      }
+    ]
+  },
+  {
+    "id": 1585,
+    "tmdb_id": 1585,
+    "title": "It's a Wonderful Life",
+    "name": "It's a Wonderful Life",
+    "release_date": "1946-12-20",
+    "vote_average": 8.3,
+    "vote_count": 5238,
+    "popularity": 24.5082,
+    "media_type": "movie",
+    "poster_path": "https://image.tmdb.org/t/p/w500/bSqt9rhDZx1Q7UZ86dBPKdNomp2.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
+    "overview": "George Bailey has spent his entire life giving to the people of Bedford Falls.  All that prevents rich skinflint Mr. Potter from taking over the entire town is George's modest building and loan company.  But on Christmas Eve the business's $8,000 is lost and George's troubles begin.",
+    "genres": [
+      {
+        "id": 18,
+        "name": "Drama"
+      },
+      {
+        "id": 10751,
+        "name": "Family"
+      },
+      {
+        "id": 14,
+        "name": "Fantasy"
+      }
+    ]
+  },
+  {
+    "id": 337372,
+    "tmdb_id": 337372,
+    "title": "Esref Tek",
+    "name": "Esref Tek",
+    "release_date": "2026-12-15",
+    "vote_average": 9,
+    "vote_count": 24,
+    "popularity": 125.6285,
+    "media_type": "tv",
+    "poster_path": "https://image.tmdb.org/t/p/w500/e1hj14Ry0CnYeZfcheKbpt2LXXz.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
+    "overview": "Set before the events of Eşref Rüya, Eşref Tek follows Eşref’s early years in the criminal underworld and his alliance with Kadir. The series explores the past, choices, and relationships that shaped Eşref into the man he would become.",
+    "genres": [
+      {
+        "id": 10759,
+        "name": "Action & Adventure"
+      },
+      {
+        "id": 80,
+        "name": "Crime"
+      }
+    ]
+  },
+  {
+    "id": 331822,
+    "tmdb_id": 331822,
+    "title": "Sunshine Girls",
+    "name": "Sunshine Girls",
+    "release_date": "2026-12-15",
+    "vote_average": 7.5,
+    "vote_count": 100,
+    "popularity": 3.0533,
+    "media_type": "tv",
+    "poster_path": "https://image.tmdb.org/t/p/w500/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/mb69g84NcQDeUCZi1twkas3XLi3.jpg",
+    "overview": "A sudden move from NYC to California lands go-getter Olivia at Valley High, where influencer Riley and horse-loving Taylor shake up her freshman year.",
+    "genres": [
+      {
+        "id": 18,
+        "name": "Drama"
+      }
+    ]
+  },
+  {
+    "id": 40663,
+    "tmdb_id": 40663,
+    "title": "AIBOU: Tokyo Detective Duo",
+    "name": "AIBOU: Tokyo Detective Duo",
+    "release_date": "2002-10-09",
+    "vote_average": 7.5,
+    "vote_count": 24,
+    "popularity": 247.7074,
+    "media_type": "tv",
+    "poster_path": "https://image.tmdb.org/t/p/w500/8u8rCCeuBufMQ1VlGX0lruhDaPR.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/xkRI8RfjnMTDn8d9otLYneMzsJx.jpg",
+    "overview": "Detective Ukyo Sugishita confronts crime on the basis of his own convictions. He has a partner that works for him in the Special Task Unit. For the first 7 seasons, Ukyo’s first partner is Kaoru Kameyama. He is a good-natured, hot-tempered, straightforward and somewhat scattered detective. Beginning in Season 8, Takeru Kanbe replaces Kameyama. Contrary to his predecessor, Takeru is a lanky, cool, conceited and confident detective. From Season 11 to Season 13, Ukyo’s partner is a young detective Toru Kai. Toru is a son of Deputy Director-General of The National Police Agency. But he became a detective by his own effort. And starting with Season 14, Ukyo’s current partner is Wataru Kaburagi, an elite bureaucrat who came to the Metropolitan Police Department on temporary assignment. As the first partner without any career of a police officer, he will face challenging cases together with Ukyo.",
+    "genres": [
+      {
+        "id": 18,
+        "name": "Drama"
+      },
+      {
+        "id": 80,
+        "name": "Crime"
+      },
+      {
+        "id": 9648,
+        "name": "Mystery"
+      }
+    ]
+  },
+  {
+    "id": 81329,
+    "tmdb_id": 81329,
+    "title": "Chronicles of the Sun",
+    "name": "Chronicles of the Sun",
+    "release_date": "2018-08-27",
+    "vote_average": 6.5,
+    "vote_count": 130,
+    "popularity": 245.3593,
+    "media_type": "tv",
+    "poster_path": "https://image.tmdb.org/t/p/w500/t6jVlbPMtZOJoAOfeoR4yQmnjXM.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/aizbHLcKVWvJ7jxkflJzTu5Z8GE.jpg",
+    "overview": "Claire is surprised when she gets arrested for the murder of her childhood friend after she returns to Montpellier.",
+    "genres": [
+      {
+        "id": 10766,
+        "name": "Soap"
+      }
+    ]
+  },
+  {
+    "id": 65701,
+    "tmdb_id": 65701,
+    "title": "Good Mythical Morning",
+    "name": "Good Mythical Morning",
+    "release_date": "2012-01-09",
+    "vote_average": 6.9,
+    "vote_count": 100,
+    "popularity": 245.0561,
+    "media_type": "tv",
+    "poster_path": "https://image.tmdb.org/t/p/w500/jMpBQr2aNOFAI6wsC47zsOG6qOh.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/hvFCS0dMeC3ffiF4uYTKzUAkvYL.jpg",
+    "overview": "Two \"Internetainers\" (Rhett & Link) go far out and do the weirdest things, giving you a daily dose of casual comedy every Monday-Friday.",
+    "genres": [
+      {
+        "id": 35,
+        "name": "Comedy"
+      }
+    ]
+  },
+  {
     "id": 1090869,
     "tmdb_id": 1090869,
     "title": "The Lord of the Rings: The Hunt for Gollum",
@@ -7,7 +227,7 @@
     "release_date": "2026-12-17",
     "vote_average": 7.5,
     "vote_count": 100,
-    "popularity": 5.2477,
+    "popularity": 22.4148,
     "media_type": "movie",
     "poster_path": "https://image.tmdb.org/t/p/w500/dZIj0MxV54VLf39RaD4xjzjjLOY.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/aCubFc5ddEzeUVSjkwDAyAfzYnd.jpg",
@@ -229,9 +449,9 @@
     "title": "Avengers: Doomsday World Premiere",
     "name": "Avengers: Doomsday World Premiere",
     "release_date": "2026-12-14",
-    "vote_average": 7.5,
+    "vote_average": 8.8,
     "vote_count": 100,
-    "popularity": 4.2836,
+    "popularity": 5.0838,
     "media_type": "movie",
     "poster_path": "https://image.tmdb.org/t/p/w500/fayItKZbAVYe5hU0K3nza6RcKHO.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/yFTlywWh3qYy3HiFajlKfUUJUWw.jpg",
@@ -383,7 +603,7 @@
     "release_date": "2026-12-11",
     "vote_average": 8,
     "vote_count": 1,
-    "popularity": 98.9949,
+    "popularity": 113.1369,
     "media_type": "movie",
     "poster_path": "https://image.tmdb.org/t/p/w500/fRgomFlxYExJnCfjBmsXNoQyf6q.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
@@ -577,9 +797,9 @@
     "title": "DNK",
     "name": "DNK",
     "release_date": "2026-11-12",
-    "vote_average": 7,
+    "vote_average": 6.5,
     "vote_count": 1,
-    "popularity": 5.6677,
+    "popularity": 25.9056,
     "media_type": "movie",
     "poster_path": "https://image.tmdb.org/t/p/w500/3KrtkdQJa8QHnydwBOaaQ9oW3Lk.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/sdqt5U97QRDLMgKyn5dXfpQjrGp.jpg",
@@ -1029,7 +1249,7 @@
     "title": "Permafrost",
     "name": "Permafrost",
     "release_date": "2026-12-10",
-    "vote_average": 6.6,
+    "vote_average": 6.7,
     "vote_count": 1,
     "popularity": 53.1647,
     "media_type": "movie",
@@ -1093,9 +1313,9 @@
     "title": "Batman: Knightfall Part 2: Knightquest",
     "name": "Batman: Knightfall Part 2: Knightquest",
     "release_date": "2026-12-14",
-    "vote_average": 7.5,
+    "vote_average": 8.4,
     "vote_count": 100,
-    "popularity": 45.3251,
+    "popularity": 54.0965,
     "media_type": "movie",
     "poster_path": "https://image.tmdb.org/t/p/w500/9jGwTCEYaOg3xxnKFaL5ukVexLp.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/2Jcw1LQCReeSLB1TRodHqs2a0Cv.jpg",
@@ -1201,7 +1421,7 @@
     "title": "The Murder of JonBenét Ramsey",
     "name": "The Murder of JonBenét Ramsey",
     "release_date": "2026-12-10",
-    "vote_average": 7.4,
+    "vote_average": 7.2,
     "vote_count": 1,
     "popularity": 44.6273,
     "media_type": "tv",
@@ -1313,9 +1533,9 @@
     "title": "Tantara",
     "name": "Tantara",
     "release_date": "2026-12-11",
-    "vote_average": 6.3,
+    "vote_average": 7.8,
     "vote_count": 1,
-    "popularity": 64.3026,
+    "popularity": 68.3694,
     "media_type": "tv",
     "poster_path": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/ijYxv1GpYVpZpENQPgxacc2PpCC.jpg",
@@ -1501,9 +1721,9 @@
     "title": "Grifters",
     "name": "Grifters",
     "release_date": "2026-12-09",
-    "vote_average": 5.9,
+    "vote_average": 5.7,
     "vote_count": 100,
-    "popularity": 55.1814,
+    "popularity": 63.6476,
     "media_type": "tv",
     "poster_path": "https://image.tmdb.org/t/p/w500/qNFhh1JqBAtJti0w2ztLEvZKvKT.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
@@ -1941,7 +2161,7 @@
     "title": "Operation Kabul",
     "name": "Operation Kabul",
     "release_date": "2025-11-20",
-    "vote_average": 7,
+    "vote_average": 6.8,
     "vote_count": 7,
     "popularity": 241.1522,
     "media_type": "movie",
@@ -2057,7 +2277,7 @@
     "title": "Omega",
     "name": "Omega",
     "release_date": "2026-10-29",
-    "vote_average": 6.1,
+    "vote_average": 6.2,
     "vote_count": 4,
     "popularity": 45.8206,
     "media_type": "movie",
@@ -2741,7 +2961,7 @@
     "title": "In the Two Family",
     "name": "In the Two Family",
     "release_date": "2026-12-03",
-    "vote_average": 6.8,
+    "vote_average": 6.9,
     "vote_count": 2,
     "popularity": 470.9302,
     "media_type": "movie",
@@ -3045,9 +3265,9 @@
     "title": "Zero A.D.: The Birth of Christ",
     "name": "Zero A.D.: The Birth of Christ",
     "release_date": "2026-12-03",
-    "vote_average": 7.6,
+    "vote_average": 7.7,
     "vote_count": 2,
-    "popularity": 34.907,
+    "popularity": 36.7626,
     "media_type": "movie",
     "poster_path": "https://image.tmdb.org/t/p/w500/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/3dVJvgOkeyyNrqQBCZGIzSvLtTE.jpg",
@@ -3421,7 +3641,7 @@
     "title": "Recep Ivedik 8: On Tab",
     "name": "Recep Ivedik 8: On Tab",
     "release_date": "2026-12-11",
-    "vote_average": 4.7,
+    "vote_average": 5.1,
     "vote_count": 100,
     "popularity": 1379.6697,
     "media_type": "movie",
@@ -3441,7 +3661,7 @@
     "title": "Trinity",
     "name": "Trinity",
     "release_date": "2026-12-01",
-    "vote_average": 6,
+    "vote_average": 6.1,
     "vote_count": 12,
     "popularity": 100.1741,
     "media_type": "tv",
@@ -5043,7 +5263,7 @@
     "release_date": "2010-07-15",
     "vote_average": 8.4,
     "vote_count": 40799,
-    "popularity": 62.746,
+    "popularity": 63.5258,
     "media_type": "movie",
     "poster_path": "https://image.tmdb.org/t/p/w500/xlaY2zyzMfkhk0HSC5VUwzoZPU1.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
@@ -5325,7 +5545,7 @@
     "title": "Victorian Psycho",
     "name": "Victorian Psycho",
     "release_date": "2026-11-11",
-    "vote_average": 6,
+    "vote_average": 6.6,
     "vote_count": 5,
     "popularity": 34.726,
     "media_type": "movie",
@@ -6839,7 +7059,7 @@
     "release_date": "2026-12-23",
     "vote_average": 7.5,
     "vote_count": 100,
-    "popularity": 27.4033,
+    "popularity": 27.9077,
     "media_type": "movie",
     "poster_path": "https://image.tmdb.org/t/p/w500/ntjF2gemedf3ZcWzARGt6cuZlnJ.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
@@ -8425,7 +8645,7 @@
     "title": "The Debut",
     "name": "The Debut",
     "release_date": "2026-12-10",
-    "vote_average": 6.2,
+    "vote_average": 6,
     "vote_count": 100,
     "popularity": 17.531,
     "media_type": "movie",
@@ -9669,7 +9889,7 @@
     "title": "Bad Day",
     "name": "Bad Day",
     "release_date": "2026-12-11",
-    "vote_average": 6.2,
+    "vote_average": 6.1,
     "vote_count": 100,
     "popularity": 188.8364,
     "media_type": "movie",
@@ -9693,7 +9913,7 @@
     "title": "Ghost Soldier",
     "name": "Ghost Soldier",
     "release_date": "2026-11-04",
-    "vote_average": 8.4,
+    "vote_average": 8.3,
     "vote_count": 3,
     "popularity": 136.7263,
     "media_type": "movie",
@@ -9947,7 +10167,7 @@
     "release_date": "2026-12-23",
     "vote_average": 7.5,
     "vote_count": 100,
-    "popularity": 20.2554,
+    "popularity": 21.0597,
     "media_type": "movie",
     "poster_path": "https://image.tmdb.org/t/p/w500/oxaW6X3xohnzdFSBKCrCjRDckMe.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
@@ -10217,9 +10437,9 @@
     "title": "The Rules",
     "name": "The Rules",
     "release_date": "2026-10-28",
-    "vote_average": 8.9,
+    "vote_average": 9,
     "vote_count": 1,
-    "popularity": 229.8829,
+    "popularity": 293.5693,
     "media_type": "tv",
     "poster_path": "https://image.tmdb.org/t/p/w500/oSRuYY6z5CezBjb24kA1EgK3DlG.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w500/oSRuYY6z5CezBjb24kA1EgK3DlG.jpg",
@@ -10665,7 +10885,7 @@
     "title": "How to Rob a Bank",
     "name": "How to Rob a Bank",
     "release_date": "2026-11-11",
-    "vote_average": 6.6,
+    "vote_average": 6.7,
     "vote_count": 100,
     "popularity": 123.3761,
     "media_type": "movie",
@@ -15069,7 +15289,7 @@
     "title": "Klara and the Sun",
     "name": "Klara and the Sun",
     "release_date": "2026-10-21",
-    "vote_average": 6.1,
+    "vote_average": 6.2,
     "vote_count": 100,
     "popularity": 106.9356,
     "media_type": "movie",
@@ -16885,7 +17105,7 @@
     "title": "Hexed",
     "name": "Hexed",
     "release_date": "2026-11-25",
-    "vote_average": 6.4,
+    "vote_average": 6.5,
     "vote_count": 100,
     "popularity": 100.5914,
     "media_type": "movie",
@@ -17113,7 +17333,7 @@
     "title": "Crystal Lake",
     "name": "Crystal Lake",
     "release_date": "2026-10-15",
-    "vote_average": 8.6,
+    "vote_average": 8.4,
     "vote_count": 1,
     "popularity": 225.9561,
     "media_type": "tv",
@@ -21809,7 +22029,7 @@
     "title": "The Man with the Bag",
     "name": "The Man with the Bag",
     "release_date": "2026-12-02",
-    "vote_average": 6.5,
+    "vote_average": 6.6,
     "vote_count": 100,
     "popularity": 212.1767,
     "media_type": "movie",
@@ -22797,9 +23017,9 @@
     "title": "Dune: Part Three",
     "name": "Dune: Part Three",
     "release_date": "2026-12-15",
-    "vote_average": 5.5,
+    "vote_average": 5.7,
     "vote_count": 100,
-    "popularity": 177.8139,
+    "popularity": 444.4001,
     "media_type": "movie",
     "poster_path": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
@@ -23001,7 +23221,7 @@
     "title": "Overgeared",
     "name": "Overgeared",
     "release_date": "2026-10-02",
-    "vote_average": 7.7,
+    "vote_average": 7.6,
     "vote_count": 100,
     "popularity": 37.0778,
     "media_type": "tv",
@@ -23155,7 +23375,7 @@
     "release_date": "2026-12-25",
     "vote_average": 7.5,
     "vote_count": 100,
-    "popularity": 17.3762,
+    "popularity": 18.1061,
     "media_type": "movie",
     "poster_path": "https://image.tmdb.org/t/p/w500/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
@@ -25397,7 +25617,7 @@
     "title": "Verity",
     "name": "Verity",
     "release_date": "2026-09-30",
-    "vote_average": 6.9,
+    "vote_average": 7,
     "vote_count": 100,
     "popularity": 236.8477,
     "media_type": "movie",
@@ -25421,7 +25641,7 @@
     "title": "Avengers: Doomsday",
     "name": "Avengers: Doomsday",
     "release_date": "2026-12-16",
-    "vote_average": 7.7,
+    "vote_average": 7.6,
     "vote_count": 100,
     "popularity": 1951.3369,
     "media_type": "movie",
@@ -25649,7 +25869,7 @@
     "title": "Paper Tiger",
     "name": "Paper Tiger",
     "release_date": "2026-11-12",
-    "vote_average": 7.8,
+    "vote_average": 7,
     "vote_count": 100,
     "popularity": 33.0063,
     "media_type": "movie",
@@ -30216,7 +30436,7 @@
         "name": "Adventure"
       }
     ],
-    "popularity": 96.676,
+    "popularity": 97.9758,
     "vote_count": 8561
   },
   {
@@ -31040,7 +31260,7 @@
         "name": "Adventure"
       }
     ],
-    "popularity": 78.1573,
+    "popularity": 82.8112,
     "vote_count": 15537
   },
   {
@@ -31456,7 +31676,7 @@
         "name": "Action"
       }
     ],
-    "popularity": 46.1253,
+    "popularity": 49.3101,
     "vote_count": 3871
   },
   {
@@ -89616,7 +89836,7 @@
         "name": "Thriller"
       }
     ],
-    "popularity": 27.2969,
+    "popularity": 28.5667,
     "vote_count": 1628
   },
   {
