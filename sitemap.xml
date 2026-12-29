@@ -3,57 +3,145 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://alisastream.site/</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://alisastream.site/about.html</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://alisastream.site/dmca.html</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://alisastream.site/contact.html</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://alisastream.site/privacy.html</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://alisastream.site/terms.html</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://alisastream.site/?category=movies</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://alisastream.site/?category=tv</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://alisastream.site/?category=top_rated</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://alisastream.site/?movie=1766439</loc>
+    <lastmod>2026-09-28</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://image.tmdb.org/t/p/w500/xye1J91GtNmz7Rpzdizp5OeqRd9.jpg</image:loc>
+      <image:title>Watch Latest Dolphins: My Close Encounters (2026) Free HD</image:title>
+      <image:caption>Stream latest Dolphins: My Close Encounters 100% free in 4K HD on Alisa Movies.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://alisastream.site/?movie=848700</loc>
+    <lastmod>2026-10-14</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://image.tmdb.org/t/p/w500/bM37B5CuMWrPyGPpNsKzTGict4Q.jpg</image:loc>
+      <image:title>Watch Latest Minotaur (2026) Free HD</image:title>
+      <image:caption>Stream latest Minotaur 100% free in 4K HD on Alisa Movies.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://alisastream.site/?movie=1520592</loc>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://image.tmdb.org/t/p/w500/xe9V5utoUjyb92g5eBWbro1MSKd.jpg</image:loc>
+      <image:title>Watch Latest River (2027) Free HD</image:title>
+      <image:caption>Stream latest River 100% free in 4K HD on Alisa Movies.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://alisastream.site/?tv=286160</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://image.tmdb.org/t/p/w500/sMYSDPQ4WAnXBA0lGMAGFGmwLQ.jpg</image:loc>
+      <image:title>Watch Latest Whispers of Time (2026) Free HD</image:title>
+      <image:caption>Stream latest Whispers of Time 100% free in 4K HD on Alisa Movies.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://alisastream.site/?tv=347135</loc>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://image.tmdb.org/t/p/w500/77AziZDrzmRdWKDO9JV6SwHxB4i.jpg</image:loc>
+      <image:title>Watch Latest 두번째 시그널 Free HD</image:title>
+      <image:caption>Stream latest 두번째 시그널 100% free in 4K HD on Alisa Movies.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://alisastream.site/?tv=344317</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://image.tmdb.org/t/p/w500/qdAaZ50hRAmOtxfAuusm6z1div3.jpg</image:loc>
+      <image:title>Watch Latest High Korea: Under the Influence (2026) Free HD</image:title>
+      <image:caption>Stream latest High Korea: Under the Influence 100% free in 4K HD on Alisa Movies.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://alisastream.site/?tv=9537</loc>
+    <lastmod>2002-04-19</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://image.tmdb.org/t/p/w500/bQCZvbyTJFWt3majCn37ykJBpIf.jpg</image:loc>
+      <image:title>Watch Latest Atashin&apos;chi (2002) Free HD</image:title>
+      <image:caption>Stream latest Atashin&apos;chi 100% free in 4K HD on Alisa Movies.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://alisastream.site/?tv=18495</loc>
+    <lastmod>2000-05-15</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://image.tmdb.org/t/p/w500/elXJzhz1dM0lO7fK2BfO2pVtC7l.jpg</image:loc>
+      <image:title>Watch Latest Nonstop (2000) Free HD</image:title>
+      <image:caption>Stream latest Nonstop 100% free in 4K HD on Alisa Movies.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://alisastream.site/?movie=1318314</loc>
@@ -453,7 +541,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?movie=1540936</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -486,7 +574,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?movie=1875708</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -552,7 +640,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?movie=1177369</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -926,7 +1014,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?movie=1003598</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -1278,7 +1366,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?movie=1585</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -1465,7 +1553,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?movie=62</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -1685,7 +1773,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?tv=262788</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -1696,7 +1784,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?tv=291</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -1784,7 +1872,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?movie=1306322</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -1828,7 +1916,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?movie=1458319</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -1927,7 +2015,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?movie=1401586</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -1938,7 +2026,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?movie=1378760</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -1949,7 +2037,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?movie=1442761</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -2092,7 +2180,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?movie=1290379</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -2103,7 +2191,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?movie=1288438</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -2345,7 +2433,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?movie=911916</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -2378,7 +2466,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?movie=1397972</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -2675,7 +2763,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?movie=701244</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -2818,7 +2906,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?movie=1417668</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -2840,7 +2928,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?movie=953295</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -3830,7 +3918,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?movie=1384758</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -3907,7 +3995,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?movie=458896</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -4017,7 +4105,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?movie=1466228</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -4182,7 +4270,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?tv=4177</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -4369,7 +4457,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?movie=1425859</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -4424,7 +4512,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?movie=26817</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -4787,7 +4875,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?movie=1497464</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -4941,7 +5029,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?movie=1766192</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -5436,7 +5524,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?tv=3002</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -6338,7 +6426,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?movie=1696814</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -7306,7 +7394,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?movie=1792914</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -7603,7 +7691,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?tv=874</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -8076,7 +8164,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?tv=15325</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -8461,7 +8549,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?movie=1440769</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -8780,7 +8868,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?movie=1147572</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -9726,7 +9814,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?movie=1297467</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -11277,7 +11365,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?tv=10536</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -12091,7 +12179,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?movie=1266643</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -13015,7 +13103,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?movie=389</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -13103,7 +13191,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?movie=429</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -13125,7 +13213,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?movie=14537</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -13136,7 +13224,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?movie=346</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -13664,7 +13752,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?tv=2261</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -13741,7 +13829,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?tv=94722</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -13983,7 +14071,7 @@
   </url>
   <url>
     <loc>https://alisastream.site/?tv=502</loc>
-    <lastmod>2026-12-28T12:34:24.463Z</lastmod>
+    <lastmod>2026-12-29T11:45:54.706Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
