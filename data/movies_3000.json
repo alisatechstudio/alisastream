@@ -1,13 +1,533 @@
 [
   {
+    "id": 1654912,
+    "tmdb_id": 1654912,
+    "title": "Mayan: Chapter 1",
+    "name": "Mayan: Chapter 1",
+    "release_date": "2026-12-03",
+    "vote_average": 6.7,
+    "vote_count": 3,
+    "popularity": 11.8098,
+    "media_type": "movie",
+    "poster_path": "https://image.tmdb.org/t/p/w500/fuJCtKp5eoNNJR00mzrxKXVAOFZ.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/osNn5MDd1UjBuxYuaLNITPiurIK.jpg",
+    "overview": "Jeson, a struggling police officer investigates a mysterious case and must confront reverse worshippers who travel through society's dark paths.",
+    "genres": [
+      {
+        "id": 9648,
+        "name": "Mystery"
+      },
+      {
+        "id": 53,
+        "name": "Thriller"
+      },
+      {
+        "id": 14,
+        "name": "Fantasy"
+      },
+      {
+        "id": 27,
+        "name": "Horror"
+      }
+    ]
+  },
+  {
+    "id": 1671541,
+    "tmdb_id": 1671541,
+    "title": "Three Kingdoms: The Beginning",
+    "name": "Three Kingdoms: The Beginning",
+    "release_date": "2026-06-27",
+    "vote_average": 6.6,
+    "vote_count": 5,
+    "popularity": 8.3247,
+    "media_type": "movie",
+    "poster_path": "https://image.tmdb.org/t/p/w500/5tHbsMp3jNFTZLizJnQxaod4MnI.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/ysftTAaYr3Hu1Vy8b4AFoIUis6C.jpg",
+    "overview": "Toward the end of the Eastern Han Dynasty, amid nationwide unrest, Cao Cao and Yuan Shao sought to enlist General-in-Chief He Jin’s support to check the power of the eunuchs and restore the Han Dynasty to its rightful order. Unexpectedly, Dong Zhuo seized the chaos to march his troops into the capital, plotting to dethrone the reigning emperor and install a new one.Swept up in the torrential tide of troubled times, a host of warlords emerged one after another: Yuan Shu, Lü Bu, Sun Jian, as well as Liu Bei, Guan Yu and Zhang Fei. Turmoil engulfed Luoyang, and the fate of the great Han Empire stood at a crossroads…",
+    "genres": [
+      {
+        "id": 16,
+        "name": "Animation"
+      },
+      {
+        "id": 36,
+        "name": "History"
+      }
+    ]
+  },
+  {
+    "id": 1596658,
+    "tmdb_id": 1596658,
+    "title": "Hello Kadhal",
+    "name": "Hello Kadhal",
+    "release_date": "2026-12-04",
+    "vote_average": 7.5,
+    "vote_count": 2,
+    "popularity": 8.0308,
+    "media_type": "movie",
+    "poster_path": "https://image.tmdb.org/t/p/w500/jxUi4nDuWq8qz49B3D1rxU9AvRm.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/3opTYdoOqjJeofV2JIqPtpH2Dr0.jpg",
+    "overview": "Three strangers Jayanthan, Veena, and Shruthi cross paths in unexpected ways, setting  off a heartwarming journey filled with laughter, emotions, and surprising connections. As their  lives intertwine, they discover the beauty of human relationships and the power of  understanding, leading to a fresh perspective on life, love, and the bonds that bring people  together.",
+    "genres": [
+      {
+        "id": 10749,
+        "name": "Romance"
+      },
+      {
+        "id": 35,
+        "name": "Comedy"
+      },
+      {
+        "id": 18,
+        "name": "Drama"
+      }
+    ]
+  },
+  {
+    "id": 175168,
+    "tmdb_id": 175168,
+    "title": "Lust of the Dead",
+    "name": "Lust of the Dead",
+    "release_date": "2012-07-13",
+    "vote_average": 6.5,
+    "vote_count": 270,
+    "popularity": 34.5219,
+    "media_type": "movie",
+    "poster_path": "https://image.tmdb.org/t/p/w500/fyiGTyzQV3vcuwEAoOFRmoT2L1m.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/plbid03OmJkBd6UoOulKPexRq0I.jpg",
+    "overview": "After a nuclear attack in Tokyo, the female population is attacked by infected males who have become sex-crazed zombies, hungry for human flesh. Officeworker Momoko and nurse Nozomi seek shelter in a Shinto Shrine, where they meet housewife Kanae and school girl Tamae. With no choices left to them, the group of girls decides to take a stand and arm themselves with assault rifles and explosives to fight off hordes of horny zombies. What is the secret to killing the zombies for good?",
+    "genres": [
+      {
+        "id": 35,
+        "name": "Comedy"
+      },
+      {
+        "id": 27,
+        "name": "Horror"
+      }
+    ]
+  },
+  {
+    "id": 49026,
+    "tmdb_id": 49026,
+    "title": "The Dark Knight Rises",
+    "name": "The Dark Knight Rises",
+    "release_date": "2012-07-17",
+    "vote_average": 7.8,
+    "vote_count": 25618,
+    "popularity": 61.6904,
+    "media_type": "movie",
+    "poster_path": "https://image.tmdb.org/t/p/w500/hr0L2aueqlP2BYUblTTjmtn0hw4.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/c3OHQncTAnKFhdOTX7D3LTW6son.jpg",
+    "overview": "Following the death of District Attorney Harvey Dent, Batman assumes responsibility for Dent's crimes to protect the late attorney's reputation and is subsequently hunted by the Gotham City Police Department. Eight years later, Batman encounters the mysterious Selina Kyle and the villainous Bane, a new terrorist leader who overwhelms Gotham's finest. The Dark Knight resurfaces to protect a city that has branded him an enemy.",
+    "genres": [
+      {
+        "id": 28,
+        "name": "Action"
+      },
+      {
+        "id": 80,
+        "name": "Crime"
+      },
+      {
+        "id": 53,
+        "name": "Thriller"
+      }
+    ]
+  },
+  {
+    "id": 272,
+    "tmdb_id": 272,
+    "title": "Batman Begins",
+    "name": "Batman Begins",
+    "release_date": "2005-06-10",
+    "vote_average": 7.7,
+    "vote_count": 23829,
+    "popularity": 61.4322,
+    "media_type": "movie",
+    "poster_path": "https://image.tmdb.org/t/p/w500/sPX89Td70IDDjVr85jdSBb4rWGr.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/9IIBboV7MCT0bTxzXHmWK1Hq558.jpg",
+    "overview": "Driven by tragedy, billionaire Bruce Wayne dedicates his life to uncovering and defeating the corruption that plagues his home, Gotham City.  Unable to work within the system, he instead creates a new identity, a symbol of fear for the criminal underworld - The Batman.",
+    "genres": [
+      {
+        "id": 18,
+        "name": "Drama"
+      },
+      {
+        "id": 80,
+        "name": "Crime"
+      },
+      {
+        "id": 28,
+        "name": "Action"
+      }
+    ]
+  },
+  {
+    "id": 249037,
+    "tmdb_id": 249037,
+    "title": "The Twin",
+    "name": "The Twin",
+    "release_date": "2027-01-01",
+    "vote_average": 4,
+    "vote_count": 1,
+    "popularity": 10.7866,
+    "media_type": "tv",
+    "poster_path": "https://image.tmdb.org/t/p/w500/7efTKzY9TpGFWMWIEpYLZSsrR3r.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/jVngpjvlTHJBCIejlGCPjkRZGA4.jpg",
+    "overview": "After a tragic accident, a desperate man turns to his estranged twin brother and sister-in-law for help, only to set off a devastating chain of events.",
+    "genres": [
+      {
+        "id": 80,
+        "name": "Crime"
+      },
+      {
+        "id": 18,
+        "name": "Drama"
+      }
+    ]
+  },
+  {
+    "id": 46195,
+    "tmdb_id": 46195,
+    "title": "MONOGATARI Series",
+    "name": "MONOGATARI Series",
+    "release_date": "2009-07-03",
+    "vote_average": 8.1,
+    "vote_count": 545,
+    "popularity": 113.3313,
+    "media_type": "tv",
+    "poster_path": "https://image.tmdb.org/t/p/w500/zCEjjb1NH3LLsWeZx47wOeqkezf.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/4GHrNIqfM12P7YeIrsUqYbv3dy9.jpg",
+    "overview": "Koyomi Araragi, a high school student, finds himself constantly encountering girls afflicted by supernatural \"oddities.\" He dedicates himself to helping them, often with the aid of the eccentric specialist Meme Oshino. Each arc talks about a different girl's unique struggle and the mysterious cause of their affliction. The series explores themes of adolescence, personal growth, and the complexities of human relationships. It's known for its witty dialogue, stylistic animation, and unique narrative structure.",
+    "genres": [
+      {
+        "id": 16,
+        "name": "Animation"
+      },
+      {
+        "id": 35,
+        "name": "Comedy"
+      },
+      {
+        "id": 18,
+        "name": "Drama"
+      },
+      {
+        "id": 9648,
+        "name": "Mystery"
+      }
+    ]
+  },
+  {
+    "id": 337733,
+    "tmdb_id": 337733,
+    "title": "The Fledgling Demon Lord's Starter Shop",
+    "name": "The Fledgling Demon Lord's Starter Shop",
+    "release_date": "2027-01-04",
+    "vote_average": 7.5,
+    "vote_count": 100,
+    "popularity": 9.6962,
+    "media_type": "tv",
+    "poster_path": "https://image.tmdb.org/t/p/w500/AoP1cwERjCibz1QFfQdAkBksNag.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/kOmxn69u5O7OvneReS5iSG8yrTb.jpg",
+    "overview": "Ten years after the hero's victory over the demon lord, the once-bustling village of Beginnerville has fallen quiet. Villager works to keep The Nest, his late father's legendary item shop, afloat by picking up odd jobs. Then one day a mysterious girl with golden eyes appears before Villager, kicking off a dramatic new chapter in his otherwise ordinary life!",
+    "genres": [
+      {
+        "id": 16,
+        "name": "Animation"
+      },
+      {
+        "id": 35,
+        "name": "Comedy"
+      },
+      {
+        "id": 10759,
+        "name": "Action & Adventure"
+      },
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      }
+    ]
+  },
+  {
+    "id": 210178,
+    "tmdb_id": 210178,
+    "title": "Black Snow",
+    "name": "Black Snow",
+    "release_date": "2023-01-01",
+    "vote_average": 7,
+    "vote_count": 112,
+    "popularity": 13.2553,
+    "media_type": "tv",
+    "poster_path": "https://image.tmdb.org/t/p/w500/8cYzv4vR2u4IA8rx7yk0r8P8uIp.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/zqkqT0JGAz1x5cRhyOB069bV6ap.jpg",
+    "overview": "Unsolved murders, missing people, cold cases. How do you cope with not knowing what happened? Detective James Cormack (Travis Fimmel) is focused on solving cold-case mysteries. At the same time, he’s haunted by his personal quest to find his younger brother, who vanished when they were children.",
+    "genres": [
+      {
+        "id": 80,
+        "name": "Crime"
+      }
+    ]
+  },
+  {
+    "id": 281235,
+    "tmdb_id": 281235,
+    "title": "Star Gate",
+    "name": "Star Gate",
+    "release_date": "2026-12-31",
+    "vote_average": 7.5,
+    "vote_count": 100,
+    "popularity": 6.8085,
+    "media_type": "tv",
+    "poster_path": "https://image.tmdb.org/t/p/w500/97tOjpYL2gyx3aOn3RbzeCYy4He.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/3HH4S35j6R2OmYAN3rWVBCdg9ov.jpg",
+    "overview": "Investigating his friend's death, Li Hao learns he's the next target and teams up with a master to fight back.",
+    "genres": [
+      {
+        "id": 16,
+        "name": "Animation"
+      },
+      {
+        "id": 10759,
+        "name": "Action & Adventure"
+      },
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      }
+    ]
+  },
+  {
+    "id": 114461,
+    "tmdb_id": 114461,
+    "title": "Ahsoka",
+    "name": "Ahsoka",
+    "release_date": "2023-08-22",
+    "vote_average": 7.4,
+    "vote_count": 1405,
+    "popularity": 23.78,
+    "media_type": "tv",
+    "poster_path": "https://image.tmdb.org/t/p/w500/eiJeWeCAEZAmRppnXHiTWDcCd3Q.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/31GIcUUcdQPRkVtmdqgQWJMhXj1.jpg",
+    "overview": "Former Jedi Knight Ahsoka Tano investigates an emerging threat to a vulnerable galaxy.",
+    "genres": [
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      },
+      {
+        "id": 10759,
+        "name": "Action & Adventure"
+      },
+      {
+        "id": 18,
+        "name": "Drama"
+      }
+    ]
+  },
+  {
+    "id": 243200,
+    "tmdb_id": 243200,
+    "title": "Old Dog, New Tricks",
+    "name": "Old Dog, New Tricks",
+    "release_date": "2025-10-03",
+    "vote_average": 6.7,
+    "vote_count": 66,
+    "popularity": 5.0654,
+    "media_type": "tv",
+    "poster_path": "https://image.tmdb.org/t/p/w500/UgYg7GY6LYQnGhCmt1PQ7OhwEU.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/jeua3sqZS9JQkOIBToLm6rvNUn9.jpg",
+    "overview": "Cash-strapped vet Antón takes a job at a fancy pet store, going from treating rural farm animals to peddling premium treats for pampered pooches.",
+    "genres": [
+      {
+        "id": 35,
+        "name": "Comedy"
+      }
+    ]
+  },
+  {
+    "id": 74561,
+    "tmdb_id": 74561,
+    "title": "Who's the Murderer",
+    "name": "Who's the Murderer",
+    "release_date": "2016-03-27",
+    "vote_average": 8.6,
+    "vote_count": 16,
+    "popularity": 175.7849,
+    "media_type": "tv",
+    "poster_path": "https://image.tmdb.org/t/p/w500/bBtd3p4DZmVEuv8L9SelQ0MVE2B.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/cakRVxJh1MI8Sj3aJ1f75uvUSze.jpg",
+    "overview": "The cast is introduced to the settings and suspects of a murder case for the new episode. The cast then chooses their role in the episode, as a particular suspect or the detective.",
+    "genres": [
+      {
+        "id": 80,
+        "name": "Crime"
+      },
+      {
+        "id": 9648,
+        "name": "Mystery"
+      },
+      {
+        "id": 10764,
+        "name": "Reality"
+      }
+    ]
+  },
+  {
+    "id": 4013,
+    "tmdb_id": 4013,
+    "title": "Virtues of Harmony II",
+    "name": "Virtues of Harmony II",
+    "release_date": "2003-05-05",
+    "vote_average": 7.5,
+    "vote_count": 2,
+    "popularity": 146.5837,
+    "media_type": "tv",
+    "poster_path": "https://image.tmdb.org/t/p/w500/im3qS74ptAtmu7Tz07cN3xnW7xn.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/ulfQAr9vrBp5FCldESWbz9w8x6v.jpg",
+    "overview": "The Virtues of Harmony II is a long-running TVB television series, which follows its first series, Virtues of Harmony, a series set in Ancient China. This new, second series of the Virtues of Harmony is set in Modern Hong Kong.",
+    "genres": [
+      {
+        "id": 35,
+        "name": "Comedy"
+      },
+      {
+        "id": 10751,
+        "name": "Family"
+      },
+      {
+        "id": 18,
+        "name": "Drama"
+      }
+    ]
+  },
+  {
+    "id": 67667,
+    "tmdb_id": 67667,
+    "title": "Beyblade Burst",
+    "name": "Beyblade Burst",
+    "release_date": "2016-04-04",
+    "vote_average": 8.3,
+    "vote_count": 349,
+    "popularity": 144.7827,
+    "media_type": "tv",
+    "poster_path": "https://image.tmdb.org/t/p/w500/fG7BHxDlntPyB57UuNo9sXmAmLV.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/w7PYFLVjf19azUbkJmFxid0sIt3.jpg",
+    "overview": "Middle schooler Valt Aoi, with his Beyblade Valkyrie (Valtryek), faces off against friends, classmates, and rivals to become the world's number one Blader.",
+    "genres": [
+      {
+        "id": 10759,
+        "name": "Action & Adventure"
+      },
+      {
+        "id": 16,
+        "name": "Animation"
+      },
+      {
+        "id": 35,
+        "name": "Comedy"
+      },
+      {
+        "id": 10762,
+        "name": "Kids"
+      },
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      },
+      {
+        "id": 10751,
+        "name": "Family"
+      }
+    ]
+  },
+  {
+    "id": 12971,
+    "tmdb_id": 12971,
+    "title": "Dragon Ball Z",
+    "name": "Dragon Ball Z",
+    "release_date": "1989-04-26",
+    "vote_average": 8.4,
+    "vote_count": 5111,
+    "popularity": 162.3635,
+    "media_type": "tv",
+    "poster_path": "https://image.tmdb.org/t/p/w500/tusvRAKTvKseubkfepvYkNHx5xH.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/ydf1CeiBLfdxiyNTpskM0802TKl.jpg",
+    "overview": "Now happily married and with a son, martial arts champion Goku must defend Earth from a series of extraterrestrial invaders bent on destruction.",
+    "genres": [
+      {
+        "id": 16,
+        "name": "Animation"
+      },
+      {
+        "id": 10765,
+        "name": "Sci-Fi & Fantasy"
+      },
+      {
+        "id": 10759,
+        "name": "Action & Adventure"
+      }
+    ]
+  },
+  {
+    "id": 81978,
+    "tmdb_id": 81978,
+    "title": "You Quiz on the Block",
+    "name": "You Quiz on the Block",
+    "release_date": "2018-08-29",
+    "vote_average": 8.3,
+    "vote_count": 6,
+    "popularity": 150.3505,
+    "media_type": "tv",
+    "poster_path": "https://image.tmdb.org/t/p/w500/4zAQgKWGP2bJk11OKvwY1GCJjQR.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/fDSZ9s6QJfgDvqceTBLUFpNB71j.jpg",
+    "overview": "Yoo Jae-suk and Jo Se-ho who enter ordinary people's everyday lives, chat with them, and give them surprise quizzes! The talk and quiz show program will spotlight these people's lives and aims to gift them a refreshing, different kind of day. Recently they're also inviting celebrities & professionals to the show.",
+    "genres": [
+      {
+        "id": 10767,
+        "name": "Talk"
+      },
+      {
+        "id": 35,
+        "name": "Comedy"
+      }
+    ]
+  },
+  {
+    "id": 72896,
+    "tmdb_id": 72896,
+    "title": "My Little Old Boy",
+    "name": "My Little Old Boy",
+    "release_date": "2016-08-26",
+    "vote_average": 7.3,
+    "vote_count": 11,
+    "popularity": 153.328,
+    "media_type": "tv",
+    "poster_path": "https://image.tmdb.org/t/p/w500/fgeWRIiigNHLxy3qEzM0HqNcFHT.jpg",
+    "backdrop_path": "https://image.tmdb.org/t/p/w1280/vrLDuQ5L45f7vFWpMT17WopdWx0.jpg",
+    "overview": "How much do you know about your grown up son? In Mom’s Diary, the daily lives of the grown up celebrity sons are closely observed by their mothers. Do you know why your son drinks so much these days? How much do you know about your son’s philosophy in his life style? Heart-warming moments of observational communication between a mother and a son can be seen on Mom’s Diary.",
+    "genres": [
+      {
+        "id": 10764,
+        "name": "Reality"
+      },
+      {
+        "id": 10767,
+        "name": "Talk"
+      }
+    ]
+  },
+  {
     "id": 1433568,
     "tmdb_id": 1433568,
     "title": "The Rope Curse 4: Kuntilanak",
     "name": "The Rope Curse 4: Kuntilanak",
     "release_date": "2026-08-27",
-    "vote_average": 4.3,
+    "vote_average": 4.5,
     "vote_count": 3,
-    "popularity": 16.4562,
+    "popularity": 18.6084,
     "media_type": "movie",
     "poster_path": "https://image.tmdb.org/t/p/w500/neNMjp52L4KzW0zzmKRsMxbqztL.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/2VDV1ZBHV1PKKBcWjRRCydZO1YR.jpg",
@@ -35,7 +555,7 @@
     "release_date": "2026-12-03",
     "vote_average": 8,
     "vote_count": 2,
-    "popularity": 5.5511,
+    "popularity": 15.8958,
     "media_type": "movie",
     "poster_path": "https://image.tmdb.org/t/p/w500/eFTRw95lgDGbf5nUvcCUamXhkRI.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/zM8b3Zq2dAswk4kpGYvG9Y2A0Bb.jpg",
@@ -77,9 +597,9 @@
     "title": "We Live in Nanjing",
     "name": "We Live in Nanjing",
     "release_date": "2026-12-31",
-    "vote_average": 7.5,
+    "vote_average": 8.7,
     "vote_count": 100,
-    "popularity": 6.0789,
+    "popularity": 23.7978,
     "media_type": "tv",
     "poster_path": "https://image.tmdb.org/t/p/w500/iE38sP4dLeWktFfdaKtKZ2KUyBP.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/2esOsLi0PMQdUXOzqa6zeJ9HK7A.jpg",
@@ -97,9 +617,9 @@
     "title": "The Day",
     "name": "The Day",
     "release_date": "2026-12-31",
-    "vote_average": 7.5,
+    "vote_average": 5.7,
     "vote_count": 100,
-    "popularity": 5.8671,
+    "popularity": 31.0791,
     "media_type": "tv",
     "poster_path": "https://image.tmdb.org/t/p/w500/hufdi1NnrWe64GZTx9CdKNuTjax.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/eZwajFwwsEK8PyntRm6x1VMjZw4.jpg",
@@ -123,7 +643,7 @@
     "release_date": "2027-01-07",
     "vote_average": 7.5,
     "vote_count": 100,
-    "popularity": 10.9154,
+    "popularity": 13.998,
     "media_type": "tv",
     "poster_path": "https://image.tmdb.org/t/p/w500/jUBZ1q8ozhqc9YMP88nlvHLRMvh.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/m0aZswbptBViHwn5a76IcGj5ylj.jpg",
@@ -527,7 +1047,7 @@
     "release_date": "2026-10-14",
     "vote_average": 7.4,
     "vote_count": 84,
-    "popularity": 17.6661,
+    "popularity": 18.8006,
     "media_type": "movie",
     "poster_path": "https://image.tmdb.org/t/p/w500/bM37B5CuMWrPyGPpNsKzTGict4Q.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/m992n3hkPkncKK2n2UDi5FJabRv.jpg",
@@ -579,7 +1099,7 @@
     "release_date": "2026-12-28",
     "vote_average": 8,
     "vote_count": 1,
-    "popularity": 86.6544,
+    "popularity": 164.8533,
     "media_type": "tv",
     "poster_path": "https://image.tmdb.org/t/p/w500/sMYSDPQ4WAnXBA0lGMAGFGmwLQ.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/qMXxIXAcf82eBcyUC20JwbL4zeX.jpg",
@@ -603,7 +1123,7 @@
     "release_date": "",
     "vote_average": 6,
     "vote_count": 1,
-    "popularity": 36.6988,
+    "popularity": 52.3269,
     "media_type": "tv",
     "poster_path": "https://image.tmdb.org/t/p/w500/77AziZDrzmRdWKDO9JV6SwHxB4i.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w500/77AziZDrzmRdWKDO9JV6SwHxB4i.jpg",
@@ -701,9 +1221,9 @@
     "title": "Irandu Vaanam",
     "name": "Irandu Vaanam",
     "release_date": "2026-12-25",
-    "vote_average": 9.7,
+    "vote_average": 9.3,
     "vote_count": 1,
-    "popularity": 104.6838,
+    "popularity": 106.1333,
     "media_type": "movie",
     "poster_path": "https://image.tmdb.org/t/p/w500/19F2dNaN0eE41OGT5h8eUtM528l.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/9dhHV72WZUeYnYn59KNL0ocuXSA.jpg",
@@ -851,7 +1371,7 @@
     "release_date": "2016-10-13",
     "vote_average": 7.6,
     "vote_count": 530,
-    "popularity": 297.7859,
+    "popularity": 323.9736,
     "media_type": "tv",
     "poster_path": "https://image.tmdb.org/t/p/w500/b7ygC3GRaq4xc0nkWdGnydtMfvD.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/ypWZ3iWt16kOoXfaD7KzgPqa8Bl.jpg",
@@ -1057,7 +1577,7 @@
     "title": "The Åre Murders",
     "name": "The Åre Murders",
     "release_date": "2025-02-06",
-    "vote_average": 6.6,
+    "vote_average": 6.7,
     "vote_count": 155,
     "popularity": 38.8893,
     "media_type": "tv",
@@ -1751,7 +2271,7 @@
     "release_date": "2026-12-24",
     "vote_average": 9.5,
     "vote_count": 1,
-    "popularity": 36.9898,
+    "popularity": 37.7938,
     "media_type": "tv",
     "poster_path": "https://image.tmdb.org/t/p/w500/26EALpY7vBaaboL9YE9HMopp5LE.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/cWzRjD18FjAkFPAkrJGPF7g7oWd.jpg",
@@ -1771,7 +2291,7 @@
     "release_date": "2026-12-24",
     "vote_average": 7.1,
     "vote_count": 100,
-    "popularity": 70.2538,
+    "popularity": 74.3193,
     "media_type": "tv",
     "poster_path": "https://image.tmdb.org/t/p/w500/mkWgTOVB5WUNMoLnhdtvaTrOnP7.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/2BYPoKb0jT4mj6Y9yPoljCxKDTY.jpg",
@@ -1893,7 +2413,7 @@
     "title": "King",
     "name": "King",
     "release_date": "2026-12-23",
-    "vote_average": 5.7,
+    "vote_average": 6,
     "vote_count": 100,
     "popularity": 200.0764,
     "media_type": "movie",
@@ -3097,7 +3617,7 @@
     "title": "Give Me Some Sugah",
     "name": "Give Me Some Sugah",
     "release_date": "2026-12-16",
-    "vote_average": 7.6,
+    "vote_average": 7.7,
     "vote_count": 100,
     "popularity": 51.0778,
     "media_type": "movie",
@@ -4637,7 +5157,7 @@
     "title": "Batman: Knightfall Part 2: Knightquest",
     "name": "Batman: Knightfall Part 2: Knightquest",
     "release_date": "2026-12-14",
-    "vote_average": 8,
+    "vote_average": 8.1,
     "vote_count": 100,
     "popularity": 78.5326,
     "media_type": "movie",
@@ -4857,7 +5377,7 @@
     "title": "Tantara",
     "name": "Tantara",
     "release_date": "2026-12-11",
-    "vote_average": 8.1,
+    "vote_average": 8,
     "vote_count": 1,
     "popularity": 164.4546,
     "media_type": "tv",
@@ -5411,7 +5931,7 @@
     "release_date": "2025-01-09",
     "vote_average": 8.7,
     "vote_count": 1113,
-    "popularity": 94.2117,
+    "popularity": 98.056,
     "media_type": "tv",
     "poster_path": "https://image.tmdb.org/t/p/w500/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/7Sgo1XdCrIpJpiNsTPMi9vwKSuC.jpg",
@@ -7817,7 +8337,7 @@
     "title": "Fool Night",
     "name": "Fool Night",
     "release_date": "2026-11-26",
-    "vote_average": 8.4,
+    "vote_average": 8.1,
     "vote_count": 100,
     "popularity": 58.4268,
     "media_type": "tv",
@@ -10003,7 +10523,7 @@
     "release_date": "2026-11-18",
     "vote_average": 6.5,
     "vote_count": 100,
-    "popularity": 7.6439,
+    "popularity": 7.9862,
     "media_type": "movie",
     "poster_path": "https://image.tmdb.org/t/p/w500/9wGsCLpEplo8mh1YDklI5znT1mE.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/3UXmXTfkekS0Dchl8iIqK7XJt0t.jpg",
@@ -10383,7 +10903,7 @@
     "release_date": "2026-12-23",
     "vote_average": 6.9,
     "vote_count": 100,
-    "popularity": 221.831,
+    "popularity": 233.5088,
     "media_type": "movie",
     "poster_path": "https://image.tmdb.org/t/p/w500/ntjF2gemedf3ZcWzARGt6cuZlnJ.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
@@ -10743,7 +11263,7 @@
     "release_date": "2026-12-25",
     "vote_average": 7.9,
     "vote_count": 100,
-    "popularity": 666.3437,
+    "popularity": 668.136,
     "media_type": "tv",
     "poster_path": "https://image.tmdb.org/t/p/w500/6spxkjxCcog8HR3cLsDVROsjz3h.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/4737GKC5SaD0L7hbjxBG1DF7c4R.jpg",
@@ -11969,9 +12489,9 @@
     "title": "The Debut",
     "name": "The Debut",
     "release_date": "2026-12-10",
-    "vote_average": 7.3,
+    "vote_average": 7.4,
     "vote_count": 100,
-    "popularity": 37.78,
+    "popularity": 38.1802,
     "media_type": "movie",
     "poster_path": "https://image.tmdb.org/t/p/w500/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/nR3HoUX6zvO6PigYAFOBWjQoYUD.jpg",
@@ -13489,9 +14009,9 @@
     "title": "The Angry Birds Movie 3",
     "name": "The Angry Birds Movie 3",
     "release_date": "2026-12-23",
-    "vote_average": 6.9,
+    "vote_average": 7.2,
     "vote_count": 100,
-    "popularity": 51.1861,
+    "popularity": 52.2797,
     "media_type": "movie",
     "poster_path": "https://image.tmdb.org/t/p/w500/oxaW6X3xohnzdFSBKCrCjRDckMe.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
@@ -13573,7 +14093,7 @@
     "title": "Club Kid",
     "name": "Club Kid",
     "release_date": "2026-11-04",
-    "vote_average": 7.7,
+    "vote_average": 7.6,
     "vote_count": 2,
     "popularity": 61.1963,
     "media_type": "movie",
@@ -13791,7 +14311,7 @@
     "release_date": "2026-10-22",
     "vote_average": 9,
     "vote_count": 1,
-    "popularity": 43.5837,
+    "popularity": 144.8265,
     "media_type": "tv",
     "poster_path": "https://image.tmdb.org/t/p/w500/pH1zpLMuagE8wji4kg3SEJ1RB3.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/kCuJVlfssd53g2OoNjB4HzqVWir.jpg",
@@ -14261,7 +14781,7 @@
     "title": "Focker-in-Law",
     "name": "Focker-in-Law",
     "release_date": "2026-11-25",
-    "vote_average": 6.8,
+    "vote_average": 6.7,
     "vote_count": 100,
     "popularity": 96.3758,
     "media_type": "movie",
@@ -21355,7 +21875,7 @@
     "release_date": "2023-08-13",
     "vote_average": 7,
     "vote_count": 6,
-    "popularity": 70.1649,
+    "popularity": 130.2638,
     "media_type": "tv",
     "poster_path": "https://image.tmdb.org/t/p/w500/oC2MuEWxnLVTyYw70XoK2HFf7nW.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/kQ58qbyCGkdmqKZtxMZbLNpgSxX.jpg",
@@ -23085,7 +23605,7 @@
     "title": "Artificial",
     "name": "Artificial",
     "release_date": "2026-12-25",
-    "vote_average": 7.2,
+    "vote_average": 7.3,
     "vote_count": 100,
     "popularity": 23.7459,
     "media_type": "movie",
@@ -26697,9 +27217,9 @@
     "title": "Werwulf",
     "name": "Werwulf",
     "release_date": "2026-12-25",
-    "vote_average": 7.6,
+    "vote_average": 7.5,
     "vote_count": 100,
-    "popularity": 133.6299,
+    "popularity": 135.4325,
     "media_type": "movie",
     "poster_path": "https://image.tmdb.org/t/p/w500/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
@@ -29065,7 +29585,7 @@
     "title": "The Further Mis-Adventures of Cliff Booth",
     "name": "The Further Mis-Adventures of Cliff Booth",
     "release_date": "2026-11-25",
-    "vote_average": 7.2,
+    "vote_average": 7.3,
     "vote_count": 100,
     "popularity": 239.9942,
     "media_type": "movie",
@@ -29295,7 +29815,7 @@
     "release_date": "2001-11-16",
     "vote_average": 7.9,
     "vote_count": 30264,
-    "popularity": 153.9638,
+    "popularity": 155.5573,
     "media_type": "movie",
     "poster_path": "https://image.tmdb.org/t/p/w500/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
@@ -31529,7 +32049,7 @@
     "title": "Men on a Mission",
     "name": "Men on a Mission",
     "release_date": "2015-12-05",
-    "vote_average": 7.2,
+    "vote_average": 7.1,
     "vote_count": 42,
     "popularity": 309.8171,
     "media_type": "tv",
@@ -33560,7 +34080,7 @@
         "name": "History"
       }
     ],
-    "popularity": 86.3484,
+    "popularity": 91.5653,
     "vote_count": 12487
   },
   {
@@ -33568,7 +34088,7 @@
     "tmdb_id": 1212763,
     "title": "Evil Dead Burn",
     "release_date": "2026-07-07",
-    "vote_average": 7.6,
+    "vote_average": 7.5,
     "media_type": "movie",
     "poster_path": "https://image.tmdb.org/t/p/w500/uRxrNXQWkHoENm3nwVOZDYSCx2F.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/o0jkkpcN81QqSl8DMLScBCXyUH9.jpg",
@@ -33760,7 +34280,7 @@
         "name": "Adventure"
       }
     ],
-    "popularity": 162.5531,
+    "popularity": 170.6432,
     "vote_count": 8561
   },
   {
@@ -34611,7 +35131,7 @@
         "name": "Drama"
       }
     ],
-    "popularity": 51.5914,
+    "popularity": 53.0281,
     "vote_count": 21317
   },
   {
@@ -38736,7 +39256,7 @@
     "tmdb_id": 1465063,
     "title": "Forgotten Island",
     "release_date": "2026-09-10",
-    "vote_average": 8,
+    "vote_average": 7.9,
     "media_type": "movie",
     "poster_path": "https://image.tmdb.org/t/p/w500/Lr0Ng7Gg02RW1AyfYEL6P0WUvd.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/2o9FzuBzCqrDTdlHRuEVnGD2d5h.jpg",
@@ -51200,7 +51720,7 @@
     "tmdb_id": 1391021,
     "title": "Once Upon a Time in the Middle East",
     "release_date": "2026-08-08",
-    "vote_average": 8.7,
+    "vote_average": 8.6,
     "media_type": "movie",
     "poster_path": "https://image.tmdb.org/t/p/w500/wAuGgXjA7GV8NrKfmUKl2AP8vqG.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/zr7om0GOLOcLo7SXMmNEG5rz6de.jpg",
@@ -51215,7 +51735,7 @@
         "name": "War"
       }
     ],
-    "popularity": 15.4165,
+    "popularity": 28.2566,
     "vote_count": 38
   },
   {
@@ -55311,7 +55831,7 @@
         "name": "Adventure"
       }
     ],
-    "popularity": 14.5344,
+    "popularity": 15.0066,
     "vote_count": 555
   },
   {
@@ -66904,7 +67424,7 @@
     "tmdb_id": 467938,
     "title": "Revenge",
     "release_date": "2017-11-18",
-    "vote_average": 5.4,
+    "vote_average": 5.6,
     "media_type": "movie",
     "poster_path": "https://image.tmdb.org/t/p/w500/dWXjUGwpwGWWevcnpPuf5QGpKMw.jpg",
     "backdrop_path": "https://image.tmdb.org/t/p/w1280/31HKH7MpovHT4bTvMpnwbWl1d1G.jpg",
@@ -94476,7 +94996,7 @@
         "name": "Drama"
       }
     ],
-    "popularity": 18.7519,
+    "popularity": 19.6017,
     "vote_count": 50
   },
   {
